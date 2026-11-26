@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="#home" class="logo">MyPortfolio.</a>
+
+    <button id="menuBtn">☰</button>
+
+    <nav id="nav">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <p>WELCOME TO MY PORTFOLIO</p>
+        <h1>Hello, I'm <span>Harshit Kumar</span></h1>
+        <h2>Student & Web Developer</h2>
+        <p>I enjoy learning web development and creating
+        useful websites using HTML, CSS and JavaScript.</p>
+
+        <a href="#projects" class="btn">View My Work</a>
+        <a href="#contact" class="btn outline">Contact Me</a>
+    </div>
+
+    <div class="profile">
+        <div class="avatar">YN</div>
+        <h3>Harshit Kumar</h3>
+        <p>Web Development Student</p>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <div class="panel">
+        <p>My name is Harshit Kumar. I am a student interested
+        in technology and web development. I enjoy learning
+        new skills and creating websites.</p>
+
+        <p><b>Location:</b> kashipur, India</p>
+        <p><b>Email:</b> harshitk533@gmail.com</p>
+    </div>
+</section>
+
+<section id="education" class="section">
+    <h2>My Education</h2>
+    <div class="panel">
+        <h3>Computer science engineering / Diploma</h3>
+        <p>Uttarakhand Goverment Institute of Polytechnic </p>
+        <p>2026 - Present</p>
+        <br>
+       
+    </div>
+</section>
+
+<section id="skills" class="section">
+    <h2>My Skills</h2>
+
+    <div class="skills">
+        <div>
+            HTML
+            <i><b style="width:75%"></b></i>
+        </div>
+
+        <div>
+            CSS
+            <i><b style="width:65%"></b></i>
+        </div>
+
+        <div>
+            JavaScript
+            <i><b style="width:45%"></b></i>
+        </div>
+
+        <div>
+            Communication
+            <i><b style="width:70%"></b></i>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section">
+    <h2>My Projects</h2>
+
+    <div class="cards">
+
+        <div class="panel">
+            <h3>Simple Blog Website</h3>
+            <p>A basic blog website where visitors can
+            read posts and explore a clean interface.</p>
+            <small>HTML | CSS | JavaScript</small>
+        </div>
+
+        <div class="panel">
+            <h3>Weather Dashboard</h3>
+            <p>A weather dashboard that searches for a
+            city and displays weather information.</p>
+            <small>HTML | CSS | API</small>
+        </div>
+
+        <div class="panel">
+            <h3>Personal Portfolio</h3>
+            <p>A responsive website to introduce myself,
+            show my skills and present my projects.</p>
+            <small>HTML | CSS | JavaScript</small>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Me</h2>
+
+    <div class="contact">
+        <div>
+            <h3>Let's Connect</h3>
+            <p>Email: harshitk8533@gmail.com</p>
+            <p>Phone: +91 8533863657</p>
+        </div>
+
+        <form id="contactForm">
+            <input type="text" id="name"
+                placeholder="Your Name" required>
+
+            <input type="email"
+                placeholder="Your Email" required>
+
+            <textarea id="message"
+                placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+            <p id="formMessage"></p>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© <span id="year"></span> Harshit. All Rights Reserved.</p>
+    <a href="#home">Back to Top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
